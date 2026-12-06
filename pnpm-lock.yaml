@@ -192,8 +192,8 @@ importers:
         specifier: 20.19.43
         version: 20.19.43
       '@w5s/commitlint-config':
-        specifier: 3.32.1
-        version: 3.32.1(@commitlint/cli@21.3.0(conventional-commits-parser@7.1.4)(typescript@6.0.3))
+        specifier: 3.33.0
+        version: 3.33.0(@commitlint/cli@21.3.0(conventional-commits-parser@7.1.4)(typescript@6.0.3))
       '@w5s/eslint-config':
         specifier: 7.3.0
         version: 7.3.0(eslint@10.15.0(jiti@2.7.0))(typescript@6.0.3)
@@ -904,8 +904,8 @@ packages:
       vitest:
         optional: true
 
-  '@w5s/commitlint-config@3.32.1':
-    resolution: {integrity: sha512-b3SM5IouNYjjr1X9Oa/K4c+kho1Rvr0xK0LLJTZXRHIui9Q+283McbrhC33XDD7ErpZGwyeN7u6JbAmSpMU8HA==}
+  '@w5s/commitlint-config@3.33.0':
+    resolution: {integrity: sha512-jyiyr5jyBCLK3nVvp0Ff4ntqzq8hZ04vIAWpsZJTr0wVMdvGDrje38bir25+nPL+pUXuc3FqWVOIhM6r94XmHA==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
       '@commitlint/cli': ^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^20.0.0 || ^21.0.0
@@ -913,8 +913,8 @@ packages:
       '@commitlint/cli':
         optional: true
 
-  '@w5s/conventional-changelog@3.34.0':
-    resolution: {integrity: sha512-P6vEzUtlz/Ntr/fOxv6xx+s7ywNCAv8QDqHWaNoM23AZTAzi2L5xgDCWg7vEwI9rg3xzVL2r0Tq6J+lIWap2cQ==}
+  '@w5s/conventional-changelog@3.35.0':
+    resolution: {integrity: sha512-GvccFFOWyW2NIetlv2tlc6RSHswH+OJF2tr2QeRo/fVkY18R5LhCKF9dLW9Myzmi2AJ8j+uC557FSdk1XfJp4g==}
     engines: {node: '>=22.0.0'}
 
   '@w5s/dev@7.2.0':
@@ -3671,14 +3671,14 @@ snapshots:
       - '@typescript/native'
       - supports-color
 
-  '@w5s/commitlint-config@3.32.1(@commitlint/cli@21.3.0(conventional-commits-parser@7.1.4)(typescript@6.0.3))':
+  '@w5s/commitlint-config@3.33.0(@commitlint/cli@21.3.0(conventional-commits-parser@7.1.4)(typescript@6.0.3))':
     dependencies:
       '@commitlint/types': 21.3.0
-      '@w5s/conventional-changelog': 3.34.0
+      '@w5s/conventional-changelog': 3.35.0
     optionalDependencies:
       '@commitlint/cli': 21.3.0(conventional-commits-parser@7.1.4)(typescript@6.0.3)
 
-  '@w5s/conventional-changelog@3.34.0':
+  '@w5s/conventional-changelog@3.35.0':
     dependencies:
       '@commitlint/types': 21.3.0
       emoji-regex: 11.0.0
