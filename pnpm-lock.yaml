@@ -186,20 +186,20 @@ importers:
   .:
     devDependencies:
       '@commitlint/cli':
-        specifier: 21.2.4
-        version: 21.2.4(conventional-commits-parser@7.1.4)(typescript@6.0.3)
+        specifier: 21.3.0
+        version: 21.3.0(conventional-commits-parser@7.1.4)(typescript@6.0.3)
       '@types/node':
         specifier: 20.19.43
         version: 20.19.43
       '@w5s/commitlint-config':
         specifier: 3.32.1
-        version: 3.32.1(@commitlint/cli@21.2.4(conventional-commits-parser@7.1.4)(typescript@6.0.3))
+        version: 3.32.1(@commitlint/cli@21.3.0(conventional-commits-parser@7.1.4)(typescript@6.0.3))
       '@w5s/eslint-config':
         specifier: 7.2.0
         version: 7.2.0(eslint@10.15.0(jiti@2.7.0))(typescript@6.0.3)
       '@w5s/lefthook-config':
         specifier: 1.7.1
-        version: 1.7.1(@commitlint/cli@21.2.4(conventional-commits-parser@7.1.4)(typescript@6.0.3))(eslint@10.15.0(jiti@2.7.0))(lefthook@2.2.4)
+        version: 1.7.1(@commitlint/cli@21.3.0(conventional-commits-parser@7.1.4)(typescript@6.0.3))(eslint@10.15.0(jiti@2.7.0))(lefthook@2.2.4)
       cspell:
         specifier: 10.5.2
         version: 10.5.2
@@ -229,8 +229,8 @@ packages:
   '@cacheable/utils@2.5.0':
     resolution: {integrity: sha512-buipgOVDkkPXNR5+xBpDw7Zk2n1EvU7qBJCNUcL7rhQ//kfpOXPAvQ511Os0vpLYJ1pZnvudNytkQt2hst3wqA==}
 
-  '@commitlint/cli@21.2.4':
-    resolution: {integrity: sha512-g3M/wrQdElqGH5vROIeL2QiYIxrzqUkhCgsDyDlWfKEyQdCt10OyMB28W2cJtpZ+VNGMvmaN923infr1hOfyrg==}
+  '@commitlint/cli@21.3.0':
+    resolution: {integrity: sha512-64hJOwbVJJHG22QtHtJyyvksh9cvNN8fS6LhazEayjaR0vY20uug9RL5wMqyA7FV5sqfXC5PunyPMsxHqATRPA==}
     engines: {node: '>=22.12.0'}
     hasBin: true
 
@@ -2963,7 +2963,7 @@ snapshots:
       hashery: 1.5.1
       keyv: 5.6.0
 
-  '@commitlint/cli@21.2.4(conventional-commits-parser@7.1.4)(typescript@6.0.3)':
+  '@commitlint/cli@21.3.0(conventional-commits-parser@7.1.4)(typescript@6.0.3)':
     dependencies:
       '@commitlint/config-conventional': 21.3.0
       '@commitlint/format': 21.3.0
@@ -3764,12 +3764,12 @@ snapshots:
       - '@typescript/native'
       - supports-color
 
-  '@w5s/commitlint-config@3.32.1(@commitlint/cli@21.2.4(conventional-commits-parser@7.1.4)(typescript@6.0.3))':
+  '@w5s/commitlint-config@3.32.1(@commitlint/cli@21.3.0(conventional-commits-parser@7.1.4)(typescript@6.0.3))':
     dependencies:
       '@commitlint/types': 21.3.0
       '@w5s/conventional-changelog': 3.34.0
     optionalDependencies:
-      '@commitlint/cli': 21.2.4(conventional-commits-parser@7.1.4)(typescript@6.0.3)
+      '@commitlint/cli': 21.3.0(conventional-commits-parser@7.1.4)(typescript@6.0.3)
 
   '@w5s/conventional-changelog@3.34.0':
     dependencies:
@@ -3836,9 +3836,9 @@ snapshots:
       - ts-declaration-location
       - vitest
 
-  '@w5s/lefthook-config@1.7.1(@commitlint/cli@21.2.4(conventional-commits-parser@7.1.4)(typescript@6.0.3))(eslint@10.15.0(jiti@2.7.0))(lefthook@2.2.4)':
+  '@w5s/lefthook-config@1.7.1(@commitlint/cli@21.3.0(conventional-commits-parser@7.1.4)(typescript@6.0.3))(eslint@10.15.0(jiti@2.7.0))(lefthook@2.2.4)':
     optionalDependencies:
-      '@commitlint/cli': 21.2.4(conventional-commits-parser@7.1.4)(typescript@6.0.3)
+      '@commitlint/cli': 21.3.0(conventional-commits-parser@7.1.4)(typescript@6.0.3)
       eslint: 10.15.0(jiti@2.7.0)
       lefthook: 2.2.4
 
